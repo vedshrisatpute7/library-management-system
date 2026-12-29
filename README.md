@@ -18,3 +18,7 @@ Thiis my first demo projrct
  - Delet book records
  - Issuer books
 
+## Branching strategry 
+- main: stable code
+- feature-login
+- feature-book:Student management functionalyties
